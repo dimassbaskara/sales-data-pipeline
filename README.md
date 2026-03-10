@@ -1,5 +1,5 @@
 # Sales Data Pipeline
-**Technical Test — Data Engineer Intern | Marketing IT**
+**Technical Test — Data Engineer Intern | Marketing IT PT Pharos Indonesia**
 
 A simple ETL (Extract → Transform → Load) pipeline that processes a sales dataset from CSV into a PostgreSQL database, with data cleaning, table design, and analytical querying.
 
@@ -39,7 +39,7 @@ data_pipeline/
 
 ### 1. Clone the repository
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/dimassbaskara/sales-data-pipeline.git
 cd data_pipeline
 ```
 
@@ -75,7 +75,7 @@ DB_HOST=localhost
 DB_PORT=5432
 DB_NAME=sales_pipeline
 DB_USER=postgres
-DB_PASSWORD=your_password_here
+DB_PASSWORD=(your_password_here)
 ```
 
 ### 6. Place the dataset
@@ -105,10 +105,10 @@ python main.py
 [LOAD] Connecting to database...
 [LOAD] Running migration: 001_create_sales_table.sql
 [LOAD] Loading 88 rows into table 'sales'...
-[LOAD] ✅ Done! Table 'sales' now has 88 rows.
+[LOAD] Done! Table 'sales' now has 88 rows.
 
 ==================================================
-   PIPELINE COMPLETED SUCCESSFULLY ✅
+   PIPELINE COMPLETED SUCCESSFULLY
 ==================================================
 ```
 
